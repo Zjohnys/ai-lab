@@ -6,7 +6,7 @@ A personal AI engineering school that runs entirely on local, open-source models
 
 Each module teaches one topic and ends with a working project, tests, and measured results.
 
-> Status: Modules 0 and 1 complete. The app has a streaming chat with a local model (`qwen3:8b`, about 38 tokens/s on an RTX 3050 8 GB). Next: Module 2, measured prompt engineering.
+> Status: Modules 0, 1 and 2 complete. The app has a streaming chat with a local model and a prompt lab that evaluates prompts and models against labelled cases. Next: Module 4, structured output.
 
 ## Why local only
 
@@ -42,7 +42,7 @@ Each module teaches one topic and ends with a working project, tests, and measur
 | --- | --- | --- |
 | [0](modules/00-ambiente/README.md) | Professional environment with AI | |
 | [1](modules/01-fundamentos/README.md) | Local LLM fundamentals | |
-| 2 | Measured prompt engineering | Model benchmark (start) |
+| [2](modules/02-prompts/README.md) | Measured prompt engineering | [local-llm-triage-bench](https://github.com/Zjohnys/local-llm-triage-bench) |
 | 3 | Reusable prompts and commands | |
 | 4 | Structured output | Local code reviewer |
 | 5 | Embeddings and local RAG | ITIL helpdesk (triage + RAG) |
