@@ -20,6 +20,8 @@ O que levo disso:
 
 Stack: Python, FastAPI, Pydantic, React, TypeScript, Ollama. 102 testes no backend rodam sem modelo, no CI.
 
-Repositório: https://github.com/Zjohnys/ai-lab
+O benchmark virou um projeto próprio, que roda sozinho com qualquer modelo do Ollama: https://github.com/Zjohnys/local-llm-triage-bench
+
+Curso completo: https://github.com/Zjohnys/ai-lab
 
 #AIEngineering #LLM #Evals #PromptEngineering #Ollama #OpenSource

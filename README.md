@@ -42,7 +42,7 @@ Each module teaches one topic and ends with a working project, tests, and measur
 | --- | --- | --- |
 | [0](modules/00-ambiente/README.md) | Professional environment with AI | |
 | [1](modules/01-fundamentos/README.md) | Local LLM fundamentals | |
-| [2](modules/02-prompts/README.md) | Measured prompt engineering | Model benchmark (start) |
+| [2](modules/02-prompts/README.md) | Measured prompt engineering | [local-llm-triage-bench](https://github.com/Zjohnys/local-llm-triage-bench) |
 | 3 | Reusable prompts and commands | |
 | 4 | Structured output | Local code reviewer |
 | 5 | Embeddings and local RAG | ITIL helpdesk (triage + RAG) |

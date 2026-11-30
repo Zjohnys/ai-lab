@@ -14,6 +14,10 @@ Prompt changes are usually judged by trying a few examples by hand. This module 
 - **API**: `GET /api/evals/datasets`, `POST /api/evals/run`.
 - **Prompt lab page** in the app: pick dataset, prompts and models, run them in a queue, compare side by side, inspect the wrong cases.
 
+## Portfolio project
+
+The bench was extracted into a standalone repository, [local-llm-triage-bench](https://github.com/Zjohnys/local-llm-triage-bench): its own Ollama client, a `triage-bench` CLI, Wilson intervals in every summary, 30 tests and CI. A fresh run there on 2026-11-30 scored `qwen3:8b` + `v2_definitions` at 9/10 on the holdout, against 8/10 here on 2026-11-23, with the same prompt, model and options. One case changed answer between runs.
+
 ## Architecture
 
 ```
